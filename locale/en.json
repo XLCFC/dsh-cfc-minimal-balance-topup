@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Minimal sidebar balance · one-click top-up",
+    "description": "Shows the signed-in DeepSeek account's wallet balance at the foot of the left sidebar, above Settings, and refreshes it automatically every 30 seconds; below 2 the amount turns red, otherwise it uses the normal UI text color. Hover the row to read every wallet and the bonus balance, click it to refresh immediately. The 紧急充值 button on the right opens the official top-up page inside Harness through the desktop Platform bridge (the same native page view as Settings → Account), where ¥10 and Alipay are preselected; pressing 立即充值 on that page generates a fresh payment QR code valid for 15 minutes. Without the bridge it falls back to a browser tab. The plugin cannot create an Alipay order or QR itself. Needs a signed-in DeepSeek account, so API-key balances are not shown. Turning the plugin off removes the row.",
+    "detail": "docs/DETAIL.md"
+  }
+}

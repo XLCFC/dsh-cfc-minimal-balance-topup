@@ -1,0 +1,3 @@
+- insert:
+    - id: cfc-balance-topup
+      name: dsh-cfc-minimal-balance-topup

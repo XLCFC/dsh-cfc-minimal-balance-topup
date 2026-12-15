@@ -1,0 +1,64 @@
+{
+  "name": "dsh-cfc-minimal-balance-topup",
+  "version": "1.0.0",
+  "description": "Minimal DeepSeek Harness sidebar balance with a one-click in-app top-up page.",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": {
+    "name": "小李冲锋车 (cfc)",
+    "url": "https://github.com/XLCFC"
+  },
+  "homepage": "https://github.com/XLCFC/dsh-cfc-minimal-balance-topup#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XLCFC/dsh-cfc-minimal-balance-topup.git"
+  },
+  "bugs": {
+    "url": "https://github.com/XLCFC/dsh-cfc-minimal-balance-topup/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "balance",
+    "top-up",
+    "sidebar",
+    "minimal"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.4.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
